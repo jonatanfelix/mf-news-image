@@ -35,6 +35,7 @@ JS = r"""
       name: name(el), text, display: dsp,
       x: +r.x.toFixed(1), y: +r.y.toFixed(1), w: +r.width.toFixed(1), h: +r.height.toFixed(1),
       right: +r.right.toFixed(1), bottom: +r.bottom.toFixed(1),
+      font: parseFloat(cs.fontSize),
       leaf: !!text,
       img: el.tagName === 'IMG',
     });
@@ -93,6 +94,10 @@ for i, a in enumerate(leaves):
             overlaps.append((a["name"], a["text"][:32], c["name"], c["text"][:32], round(ox, 1), round(oy, 1)))
 if overlaps:
     issues.append(f"{len(overlaps)} text overlaps")
+
+small = [b for b in leaves if b["font"] < 16]
+if small:
+    issues.append("type under 16px: " + ", ".join(f"{b['name']}({b['font']}px, {b['text'][:24]})" for b in small[:8]))
 
 if data["overflow"]:
     issues.append(f"{len(data['overflow'])} clipped text boxes")
