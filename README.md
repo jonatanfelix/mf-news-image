@@ -5,8 +5,8 @@
 [![reward](https://make.fun/badge/news-image-20261127/jonatanfelix/mf-news-image/reward.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
 
 A newspaper front page for Friday 27 November 2026: 20 consequential stories
-from 10 regions, nine larger Commons photographs, three leads, a compact
-briefs list, a date check and a credit line.
+from 10 regions, eight larger Commons photographs plus one typographic panel,
+three leads, a compact briefs list, a date check and a credit line.
 
 - `app/poster.html` — the page (1024×1024, one composition).
 - `app/photos/` — 480 px Wikimedia Commons photographs, credited on the page.
@@ -27,4 +27,4 @@ frame, any two text boxes overlap, any text is clipped, any type is under
 ## Sources
 
 Headlines were read from named outlets on 27 November 2026 and the poster
-carries each agency name; photo credits and licences are in the commit history.
+carries each agency name; photo credits and licences are in the footer.
