@@ -1,2 +1,4 @@
 node_modules/
 /output/
+app/.chrome-profile/
+app/_*.log
