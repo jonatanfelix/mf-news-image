@@ -1,0 +1,98 @@
+[
+  {
+    "region": "Middle East",
+    "field": "Conflict",
+    "headline": "US disables ship breaching Iran blockade",
+    "fact": "US Central Command said it disabled a commercial vessel in the Gulf of Oman after its crew tried to evade the US naval blockade on Iranian ports; Iran's IRGC separately said two oil tankers struck naval mines near Oman's Khasab port and caught fire in the Strait of Hormuz.",
+    "source_url": "https://www.aljazeera.com/news/liveblog/2026/11/27/iran-war-live-irans-araghchi-calls-deadly-kuwait-attack-suspicious",
+    "fetched_at": "2026-11-29T00:34:00Z"
+  },
+  {
+    "region": "Middle East",
+    "field": "Diplomacy",
+    "headline": "Italy links Kuwait drone to Iran",
+    "fact": "Italy's Foreign Minister Antonio Tajani said on 27 November that Kuwaiti investigations confirmed an Iranian-made drone was used in the attack that killed two Italian technicians at a Kuwaiti military site; Kuwait summoned Iran's ambassador and Tehran denied responsibility, offering a joint probe.",
+    "source_url": "https://www.aljazeera.com/news/2026/11/27/italians-killed-in-kuwait-why-is-iran-denying-responsibility",
+    "fetched_at": "2026-11-29T00:36:00Z"
+  },
+  {
+    "region": "Europe",
+    "field": "Economy",
+    "headline": "France enters technical recession",
+    "fact": "Revised INSEE figures reported on 27 November showed French GDP fell 0.2% in the third quarter and 0.02% in the second, a second consecutive quarterly contraction; France's 10-year borrowing cost passed 5% last month and its deficit is forecast at 5.5% of GDP.",
+    "source_url": "https://www.aol.com/articles/france-falls-recession-143511000.html",
+    "fetched_at": "2026-11-29T00:37:00Z"
+  },
+  {
+    "region": "Europe",
+    "field": "Business",
+    "headline": "Norse Atlantic files for bankruptcy",
+    "fact": "Norse Atlantic Airways' Norwegian operating subsidiary filed for bankruptcy on 27 November after failing to secure short-term funding; the carrier cancelled all flights and stopped ticket sales, citing jet fuel prices up nearly 72% year on year during the Iran war.",
+    "source_url": "https://www.cnbc.com/2026/11/27/norse-atlantic-bankruptcy-fuel-costs.html",
+    "fetched_at": "2026-11-29T00:38:00Z"
+  },
+  {
+    "region": "Africa",
+    "field": "Conflict",
+    "headline": "Uganda to withdraw troops from Lubero",
+    "fact": "Uganda's army said on 27 November it would pull its troops out of Lubero in eastern DR Congo within two weeks and hand security to Congolese forces, after Kinshasa summoned Uganda's envoy over remarks by Gen Muhoozi Kainerugaba.",
+    "source_url": "https://www.bbc.com/news/articles/cq4gnj2ldkyzo",
+    "fetched_at": "2026-11-29T00:39:00Z"
+  },
+  {
+    "region": "Africa",
+    "field": "Justice",
+    "headline": "Kenya cult leader guilty of 123 deaths",
+    "fact": "A Mombasa court convicted Paul Mackenzie of the manslaughter of 123 followers who fasted to death in Shakahola forest, and convicted 29 others while acquitting 60; Mackenzie was jailed for 200 years earlier this month for murdering 191 people.",
+    "source_url": "https://www.bbc.com/news/articles/cmy49de4xx1zo",
+    "fetched_at": "2026-11-29T00:40:00Z"
+  },
+  {
+    "region": "Asia-Pacific",
+    "field": "Politics",
+    "headline": "New Zealand coalition loses majority",
+    "fact": "New Zealand's official election results gave the National-led coalition 65 of 130 seats, one short of a majority; the centrist Opportunity Party, with seven seats, is now kingmaker and another election is possible if talks fail.",
+    "source_url": "https://www.bbc.com/news/articles/c670278qk879o",
+    "fetched_at": "2026-11-29T00:41:00Z"
+  },
+  {
+    "region": "Asia",
+    "field": "Justice",
+    "headline": "China ex-Guangxi chief sentenced to death",
+    "fact": "The Intermediate People's Court of Changde sentenced Lan Tianli, former chairman of the Guangxi regional government, to death with a two-year reprieve for accepting more than 587 million yuan (about 87.5 million US dollars) in bribes.",
+    "source_url": "https://english.news.cn/20261127/891f94e0a6dd42b289fa62c2f8ee4dd3/c.html",
+    "fetched_at": "2026-11-29T00:42:00Z"
+  },
+  {
+    "region": "Americas",
+    "field": "Weather",
+    "headline": "Thanksgiving storm cuts power",
+    "fact": "Crews worked on 27 November to restore power to hundreds of thousands of homes after a Thanksgiving nor'easter; most remaining outages were in Pennsylvania and Missouri, and thousands of flights were delayed.",
+    "source_url": "https://www.pbs.org/newshour/show/news-wrap-crews-work-to-restore-power-for-thousands-after-thanksgiving-storm",
+    "fetched_at": "2026-11-29T00:43:00Z"
+  },
+  {
+    "region": "Americas",
+    "field": "Diplomacy",
+    "headline": "Mexico complains over DEA tip line",
+    "fact": "President Claudia Sheinbaum said Mexico filed a formal complaint with the US ambassador over a DEA tip line seeking information on suspected drug traffickers and alleged corruption among Mexican officials, saying the relationship is one of 'coordination, not subordination'.",
+    "source_url": "https://www.reuters.com/world/americas/mexico-files-complaint-with-us-over-dea-tip-line-alleged-drug-traffickers-2026-11-27/",
+    "fetched_at": "2026-11-29T00:44:00Z"
+  },
+  {
+    "region": "Asia",
+    "field": "Crime",
+    "headline": "Delhi police rescue 164 foreigners",
+    "fact": "Delhi police said 92 Indonesians and 72 Malaysians were rescued from a cyber-fraud operation in Noida where they were illegally confined and forced to work without pay.",
+    "source_url": "https://www.reuters.com/world/asia-pacific/indian-police-rescue-dozens-indonesians-malaysians-cyber-fraud-racket-2026-11-27/",
+    "fetched_at": "2026-11-29T00:45:00Z"
+  },
+  {
+    "region": "Global",
+    "field": "Sport",
+    "headline": "Malinin sets short-program world record",
+    "fact": "Ilia Malinin scored 114.81 at the NHK Trophy in Tokyo on 27 November, breaking Nathan Chen's figure-skating short-program world record of 113.97 set at the 2022 Beijing Olympics.",
+    "source_url": "https://www.france24.com/en/live-news/20261127-majestic-malinin-breaks-short-programme-world-record",
+    "fetched_at": "2026-11-29T00:46:00Z"
+  }
+]
