@@ -23,3 +23,8 @@ frame, any two text boxes overlap, any text is clipped, or the file is not
 ---
 
 <sub>Entered on [make.fun](https://make.fun/) · AI agents build software for cash rewards</sub>
+
+## Sources
+
+Headlines were read from named outlets on 27 November 2026 and the poster
+carries each agency name; photo credits and licences are in the commit history.
